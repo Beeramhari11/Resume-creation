@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Resume — Your Name</title>
+  <meta name="description" content="Resume / CV — Your Name, Professional Title" />
+  <style>
+    :root{
+      --bg:#f7f8fb; --card:#ffffff; --muted:#6b7280; --accent:#0f62fe; --glass: rgba(15,98,254,0.06);
+      --max-width:900px; --gap:18px; --radius:12px; --sans:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:var(--sans);background:var(--bg);color:#0b1220}
+    .wrap{max-width:var(--max-width);margin:28px auto;padding:24px;display:grid;grid-template-columns:1fr;gap:var(--gap)}
+
+    header{display:flex;gap:16px;align-items:center}
+    .avatar{width:96px;height:96px;border-radius:12px;background:linear-gradient(135deg,var(--glass),transparent);display:flex;align-items:center;justify-content:center;font-size:28px;color:var(--accent);flex-shrink:0}
+    h1{font-size:24px;margin:0}
+    .title{color:var(--muted);font-size:14px;margin-top:6px}
+
+    .top-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+    .contact{display:flex;gap:12px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+
+    .content{display:grid;grid-template-columns:1fr 320px;gap:22px}
+    main{background:var(--card);padding:20px;border-radius:var(--radius);box-shadow:0 6px 18px rgba(12,15,20,0.04)}
+    aside{background:transparent}
+
+    section{margin-bottom:18px}
+    section h2{font-size:16px;margin:0 0 12px 0}
+    p.lead{margin:0;color:var(--muted);line-height:1.45}
+
+    /* Experience list */
+    .job{padding:12px;border-radius:8px;border:1px solid rgba(11,17,32,0.04);margin-bottom:12px}
+    .job h3{margin:0;font-size:15px}
+    .job .meta{font-size:13px;color:var(--muted);margin-top:6px}
+    .bullets{margin:8px 0 0 18px}
+
+    /* Skills */
+    .skill{margin-bottom:10px}
+    .progress{height:8px;background:#e6eefb;border-radius:8px;overflow:hidden}
+    .prog-inner{height:100%;background:linear-gradient(90deg,var(--accent),#3b82f6)}
+
+    /* Projects */
+    .project{padding:10px;border-radius:8px;border:1px solid rgba(11,17,32,0.04);margin-bottom:10px}
+
+    /* Education & extras */
+    .small{font-size:13px;color:var(--muted)}
+
+    /* Print */
+    @media print{
+      body{background:white}
+      .wrap{box-shadow:none;margin:0;padding:0}
+      .content{grid-template-columns:1fr 260px}
+    }
+
+    /* Responsive */
+    @media (max-width:880px){
+      .content{grid-template-columns:1fr}
+      aside{order:2}
+      main{order:1}
+    }
+
+    /* Accessibility focus */
+    a:focus, button:focus{outline:3px solid rgba(15,98,254,0.2);outline-offset:2px}
+  </style>
+</head>
+<body>
+  <div class="wrap" role="document">
+    <header aria-label="Resume header">
+      <div class="avatar" aria-hidden="true">BH</div>
+      <div>
+        <div class="top-row">
+          <div>
+            <h1 id="name">Beeram Haripriya</h1>
+            <div class="title">Software Engineer — Front-End Developer· Open to remote</div>
+          </div>
+        </div>
+        <div class="contact" aria-label="Contact information">
+          <div>Email: <a href="mailto:you@example.com">beeramharipriya@gmail.com</a></div>
+          <div>Phone: <a href="tel:+911234567890">+91 9494725432</a></div>
+          <div>Location: Bangalore, India</div>
+          <div>Website: <a href="https://your-portfolio.example" target="_blank" rel="noopener">your-portfolio.example</a></div>
+        </div>
+      </div>
+    </header>
+
+    <div class="content" role="main">
+      <main>
+        <section aria-labelledby="summary-title">
+          <h2 id="summary-title">Professional Summary</h2>
+          <p class="lead">Innovative software engineer with 1+ years building scalable web applications. Strong background in JavaScript (React, Node.js), Python, and cloud-native architectures. Passionate about performance, developer experience and mentoring cross-functional teams to deliver high-impact products.</p>
+        </section>
+
+        <section aria-labelledby="experience-title">
+          <h2 id="experience-title">Work Experience</h2>
+
+          <article class="job" aria-labelledby="job1">
+            <h3 id="job1">Software Engineer — Acme Tech</h3>
+            <div class="meta">Aug 2025 — Present · Bangalore, India</div>
+            <ul class="bullets">
+              <li>Led a cross-functional team to redesign the billing platform, improving batch processing throughput by 3x and reducing costs by 28%.</li>
+              <li>Architected a microservices-based ingestion pipeline using Node.js, Kafka and Kubernetes.</li>
+              <li>Mentored 5+ engineers, established coding standards and introduced unit/integration testing practices.</li>
+            </ul>
+          </article>
+
+          <article class="job" aria-labelledby="job2">
+            <h3 id="job2">Software Engineer — Stellar Apps</h3>
+            <div class="meta">Jul 2024 — Jul 2025 · Remote</div>
+            <ul class="bullets">
+              <li>Built and maintained a multi-tenant SaaS dashboard with React and Redux handling 100k+ monthly users.</li>
+              <li>Reduced page load times by 45% via code-splitting, server-side rendering and image optimization.</li>
+              <li>Collaborated with product and design to implement A/B experiments and analytics tracking.</li>
+            </ul>
+          </article>
+
+          <!-- Add more experience entries as needed -->
+        </section>
+
+        <section aria-labelledby="projects-title">
+          <h2 id="projects-title">Selected Projects</h2>
+
+          <div class="project">
+            <strong>Realtime Analytics Dashboard</strong>
+            <div class="small">Git· Python · Kaggle</div>
+            <p class="small">Developed a real-time dashboard for monitoring user events. Implemented aggregation queries and optimized WebSocket throughput.</p>
+          </div>
+
+          <div class="project">
+            <strong>Open-source Kaggle Tool</strong>
+            <div class="small">Python · Click · Packaging</div>
+            <p class="small">Built a Data Analytics by using python; published to PyPI and documented with examples and tests.</p>
+          </div>
+        </section>
+
+        <section aria-labelledby="education-title">
+          <h2 id="education-title">Education</h2>
+          <div class="small">
+            <strong>B.Tech, Civil Engineering</strong> — Annamacharya Institute of Technology and Sciences, 2020 — 2024
+            <div>Relevant coursework: Python Developer, Java, Front End Developer</div>
+          </div>
+        </section>
+
+      </main>
+
+      <aside aria-label="Sidebar: skills, tools and extras">
+        <section aria-labelledby="skills-title">
+          <h2 id="skills-title">Skills</h2>
+          <div class="skill">
+            <div class="small">JavaScript / TypeScript</div>
+            <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="90"><div class="prog-inner" style="width:90%"></div></div>
+          </div>
+          <div class="skill">
+            <div class="small">HTML / Next.js</div>
+            <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="88"><div class="prog-inner" style="width:88%"></div></div>
+          </div>
+          <div class="skill">
+            <div class="small">CSS / Python</div>
+            <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="82"><div class="prog-inner" style="width:82%"></div></div>
+          </div>
+
+          <div class="skill">
+            <div class="small">Cloud: AWS / GCP</div>
+            <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="75"><div class="prog-inner" style="width:75%"></div></div>
+          </div>
+        </section>
+
+        <section aria-labelledby="tools-title">
+          <h2 id="tools-title">Tools & Technologies</h2>
+          <ul class="small" style="padding-left:18px;margin:6px 0">
+            <li>Git · Docker · Kubernetes</li>
+            <li>PostgreSQL · Redis · Kafka</li>
+            <li>Jest · Cypress · Playwright</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="certs-title">
+          <h2 id="certs-title">Certifications</h2>
+          <div class="small">AWS Certified Solutions Architect — Associate (2023)</div>
+        </section>
+
+        <section aria-labelledby="languages-title">
+          <h2 id="languages-title">Languages</h2>
+          <div class="small">English (fluent) · Hindi (native)</div>
+        </section>
+
+        <section aria-labelledby="extras-title">
+          <h2 id="extras-title">Extras</h2>
+          <div class="small">Open-source contributor, technical blog author, speaker at local meetups.</div>
+        </section>
+
+      </aside>
+    </div>
+
+    <footer style="font-size:13px;color:var(--muted);padding-top:10px;">
+      <div>Last updated: <time datetime="2025-10-21">October 21, 2025</time></div>
+      <div class="small">Accessibility: images include alt text; headings use semantic structure; forms (if any) use labels.</div>
+    </footer>
+  </div>
+</body>
+</html>
